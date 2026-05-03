@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student id="1">
+        <name>Alice Johnson</name>
+        <age>20</age>
+        <grade>88.5</grade>
+    </student>
+    <student id="2">
+        <name>Bob Smith</name>
+        <age>21</age>
+        <grade>76.0</grade>
+    </student>
+    <student id="3">
+        <name>Carol Davis</name>
+        <age>19</age>
+        <grade>92.3</grade>
+    </student>
+    <student id="4">
+        <name>David Lee</name>
+        <age>22</age>
+        <grade>81.7</grade>
+    </student>
+    <student id="5">
+        <name>Eva Brown</name>
+        <age>20</age>
+        <grade>95.0</grade>
+    </student>
+</students>

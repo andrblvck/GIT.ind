@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="lab2">
+    <test name="all">
+        <packages>
+            <package name="csv_parsing"/>
+            <package name="xml_parsing"/>
+            <package name="json_parsing"/>
+            <package name="refactoring"/>
+            <package name="lab2"/>
+        </packages>
+    </test>
+</suite>
